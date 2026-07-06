@@ -68,7 +68,8 @@ o	Fraud Indicator
 
 •	𝐏𝐨𝐰𝐞𝐫 𝐁𝐈 - Power Query, Data Modelling, DAX and measures, Data Visualization, Dashboard creation
 
-•	**Github**- For Documnetation
+<img width="924" height="514" alt="image" src="https://github.com/user-attachments/assets/19b3d84b-6b20-4fc1-8c24-bd144e23ab7a" />
+
 
 Data Cleaning & Transformation
 
@@ -114,6 +115,9 @@ Benefits:
 •	Efficient filtering 
 
 •	Better DAX calculations 
+<img width="924" height="514" alt="image" src="https://github.com/user-attachments/assets/264551fe-2ed7-4ccb-bd7b-989891e37462" />
+
+<img width="940" height="487" alt="image" src="https://github.com/user-attachments/assets/9c92631b-cee4-4284-b345-2931e72a8ac5" />
 
 ________________________________________
 
